@@ -1,0 +1,6 @@
+{
+  "name": "AI Interview Coach",
+  "description": "A modern AI-powered interview practice platform with personalized AI question generation, real-time timer, comprehensive feedback scoring, and history tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

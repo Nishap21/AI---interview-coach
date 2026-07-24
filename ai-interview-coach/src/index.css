@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply antialiased selection:bg-cyan-500 selection:text-black;
+  }
+}
+
+.dark body {
+  background-color: #050608;
+  color: #e2e8f0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.glass-card {
+  @apply bg-white/80 dark:bg-white/[0.03] border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-lg;
+}
+
+.glass-card-hover {
+  @apply transition-all duration-200 hover:border-indigo-500/50 hover:shadow-[0_8px_25px_-5px_rgba(79,70,229,0.25)];
+}
